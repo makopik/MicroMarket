@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  shell-app:
+    build:
+      context: .
+      dockerfile: shell/Dockerfile
+    ports:
+      - "3000:80"
+    restart: always
+
+  catalog-app:
+    build:
+      context: .
+      dockerfile: product-catalog/Dockerfile
+    ports:
+      - "3001:80"
+    restart: always

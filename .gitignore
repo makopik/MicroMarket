@@ -1,0 +1,21 @@
+# Зависимости (самое важное!)
+node_modules/
+.pnp
+.pnp.js
+
+# Результаты сборки
+dist/
+build/
+*.log
+
+# Настройки IDE (IntelliJ IDEA / WebStorm)
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Локальные конфиги
+.env
+.env.local
