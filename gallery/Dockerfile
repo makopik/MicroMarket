@@ -3,12 +3,12 @@ WORKDIR /app
 
 COPY package*.json ./
 COPY shell/package*.json ./shell/
-COPY product-catalog/package*.json ./product-catalog/
+COPY gallery/package*.json ./gallery/
 
 RUN npm install
 COPY . .
 
-RUN npm run build -w product-catalog
+RUN npm run build -w gallery
 
 FROM nginx:alpine
 COPY --from=build /app/product-catalog/dist /usr/share/nginx/html
