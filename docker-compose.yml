@@ -12,7 +12,7 @@ services:
   catalog-app:
     build:
       context: .
-      dockerfile: product-catalog/Dockerfile
+      dockerfile: gallery/Dockerfile
     ports:
       - "3001:80"
     restart: always

@@ -1,0 +1,21 @@
+{
+  "name": "@micro-market/shared-ui",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@mui/material": "^5.15.18",
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.5",
+    "@mui/icons-material": "^5.15.18"
+  }
+}

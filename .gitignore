@@ -17,5 +17,4 @@ build/
 Thumbs.db
 
 # Локальные конфиги
-.env
 .env.local
